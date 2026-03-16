@@ -1,0 +1,423 @@
+:root {
+  color-scheme: light;
+  --cream: #f6f1ea;
+  --ink: #1d1b1f;
+  --primary: #ff6f3c;
+  --secondary: #203c6a;
+  --accent: #f2c14e;
+  --muted: #5c5c5c;
+  --card: #ffffff;
+  --glass: rgba(255, 255, 255, 0.72);
+  --shadow: 0 20px 60px rgba(32, 60, 106, 0.2);
+  --radius-lg: 28px;
+  --radius-md: 18px;
+  --radius-sm: 12px;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  background: var(--cream);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--cream);
+  min-height: 100vh;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top left, #ffe5d1, transparent 55%),
+    radial-gradient(circle at 20% 80%, #d5e7ff, transparent 50%),
+    radial-gradient(circle at 80% 30%, #ffe7f1, transparent 55%),
+    linear-gradient(120deg, #fef9f4 0%, #f2f6ff 100%);
+  z-index: -2;
+}
+
+.noise {
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.12'/%3E%3C/svg%3E");
+  opacity: 0.4;
+  mix-blend-mode: multiply;
+  z-index: -1;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(18px);
+  background: rgba(246, 241, 234, 0.8);
+  z-index: 10;
+  border-bottom: 1px solid rgba(32, 60, 106, 0.08);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 6vw;
+  gap: 20px;
+}
+
+.logo {
+  font-family: "Bodoni Moda", serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+  font-size: 0.95rem;
+}
+
+.nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+  padding: 60px 6vw 80px;
+}
+
+.hero {
+  display: grid;
+  gap: 40px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  align-items: center;
+}
+
+.hero-content h1 {
+  font-family: "Bodoni Moda", serif;
+  font-size: clamp(2.6rem, 5vw, 4.2rem);
+  margin: 12px 0 18px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--secondary);
+}
+
+.lede {
+  font-size: 1.1rem;
+  color: var(--muted);
+  max-width: 520px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 32px 0;
+}
+
+.button {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 26px 70px rgba(255, 111, 60, 0.35);
+}
+
+.button.outline {
+  background: transparent;
+  color: var(--secondary);
+  border: 1px solid rgba(32, 60, 106, 0.3);
+  box-shadow: none;
+}
+
+.button.ghost {
+  background: rgba(32, 60, 106, 0.1);
+  color: var(--secondary);
+  box-shadow: none;
+}
+
+.hero-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+}
+
+.metric {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.metric-label {
+  margin: 4px 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.hero-card {
+  background: var(--glass);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(32, 60, 106, 0.12);
+}
+
+.hero-card h2 {
+  font-family: "Bodoni Moda", serif;
+  margin-top: 0;
+}
+
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.card-pill {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(32, 60, 106, 0.08);
+  color: var(--secondary);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.section-header h2 {
+  font-family: "Bodoni Moda", serif;
+  font-size: clamp(2rem, 3vw, 2.6rem);
+  margin: 0 0 8px;
+}
+
+.section-header p {
+  margin: 0;
+  max-width: 640px;
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.tile {
+  background: var(--card);
+  padding: 26px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(32, 60, 106, 0.08);
+}
+
+.tile h3 {
+  margin-top: 0;
+}
+
+.tile ul {
+  padding-left: 18px;
+  color: var(--muted);
+  margin: 16px 0 0;
+}
+
+.process {
+  background: linear-gradient(120deg, rgba(32, 60, 106, 0.08), rgba(255, 111, 60, 0.12));
+  padding: 50px;
+  border-radius: var(--radius-lg);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.step {
+  background: var(--card);
+  padding: 20px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(32, 60, 106, 0.08);
+}
+
+.step span {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.appointments {
+  background: var(--glass);
+  padding: 50px;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(32, 60, 106, 0.1);
+  box-shadow: var(--shadow);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+}
+
+.appointment-form {
+  display: grid;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+.field input,
+.field select,
+.field textarea {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(32, 60, 106, 0.2);
+  font-family: inherit;
+  font-size: 0.95rem;
+  background: #fff;
+}
+
+.field span {
+  display: block;
+}
+
+.field.span {
+  grid-column: span 2;
+}
+
+.form-note {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.appointment-card {
+  background: var(--card);
+  padding: 26px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(32, 60, 106, 0.08);
+  height: fit-content;
+}
+
+.appointment-card ol {
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+.contact-box {
+  margin-top: 24px;
+  padding: 18px;
+  border-radius: 16px;
+  background: rgba(32, 60, 106, 0.08);
+}
+
+.contact-title {
+  margin: 0 0 6px;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.contact-email {
+  margin: 0 0 14px;
+  font-weight: 600;
+}
+
+.site-footer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 40px 6vw 60px;
+  border-top: 1px solid rgba(32, 60, 106, 0.08);
+}
+
+.footer-label {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+@media (max-width: 900px) {
+  .nav-links {
+    display: none;
+  }
+
+  .field.span {
+    grid-column: span 1;
+  }
+
+  .process,
+  .appointments {
+    padding: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 40px 6vw 60px;
+    gap: 80px;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+  }
+
+  .hero-card,
+  .process,
+  .appointments {
+    padding: 24px;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-content,
+.hero-card,
+.section-header,
+.tile,
+.step,
+.appointment-card,
+.appointment-form {
+  animation: fadeUp 0.8s ease both;
+}

@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Consultant Studio | Strategy, Growth, Clarity</title>
+    <meta
+      name="description"
+      content="Independent consulting for strategy, operations, and growth. Book an appointment in minutes."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="backdrop"></div>
+    <div class="noise"></div>
+
+    <header class="site-header">
+      <nav class="nav">
+        <div class="logo">Consultant Studio</div>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#appointments">Appointments</a>
+        </div>
+        <a class="button ghost" href="#appointments">Book Now</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Independent Consulting</p>
+          <h1>Turn messy growth into a focused, measurable plan.</h1>
+          <p class="lede">
+            I partner with founders and executive teams to clarify strategy, redesign operations, and
+            launch go-to-market efforts that stick. Fast discovery. No fluff.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#appointments">Book an Appointment</a>
+            <a class="button outline" href="#services">Explore Services</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <p class="metric">10+ yrs</p>
+              <p class="metric-label">Leadership experience</p>
+            </div>
+            <div>
+              <p class="metric">45+</p>
+              <p class="metric-label">Engagements delivered</p>
+            </div>
+            <div>
+              <p class="metric">2-6 wks</p>
+              <p class="metric-label">Typical sprint timeline</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>Upcoming Focus</h2>
+          <p>
+            Helping teams refine their growth engine before the next funding round. I work best with
+            product-led and service businesses with 5-200 employees.
+          </p>
+          <div class="card-list">
+            <div class="card-pill">Strategy Reset</div>
+            <div class="card-pill">Revenue Ops</div>
+            <div class="card-pill">Leadership Coaching</div>
+            <div class="card-pill">Launch Planning</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="section-header">
+          <h2>Services Designed for Momentum</h2>
+          <p>
+            Choose a focused engagement or combine tracks for a full transformation. Every project
+            includes a clear plan, weekly touchpoints, and executive-ready outputs.
+          </p>
+        </div>
+        <div class="grid">
+          <article class="tile">
+            <h3>Growth Strategy Sprint</h3>
+            <p>Diagnose your growth blockers and map a 90-day action plan.</p>
+            <ul>
+              <li>Market + customer insight synthesis</li>
+              <li>Positioning and messaging refresh</li>
+              <li>Pipeline and funnel redesign</li>
+            </ul>
+          </article>
+          <article class="tile">
+            <h3>Operational Excellence</h3>
+            <p>Design a scalable operating system that supports your team.</p>
+            <ul>
+              <li>Workflow mapping & ownership clarity</li>
+              <li>Metrics and cadence playbook</li>
+              <li>Change management support</li>
+            </ul>
+          </article>
+          <article class="tile">
+            <h3>Leadership Advisory</h3>
+            <p>Support for executive decision-making, alignment, and clarity.</p>
+            <ul>
+              <li>Executive coaching sessions</li>
+              <li>Team alignment workshops</li>
+              <li>Board and stakeholder prep</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="process" class="section process">
+        <div class="section-header">
+          <h2>How We Work Together</h2>
+          <p>A simple, high-touch rhythm that keeps progress visible.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span>01</span>
+            <h3>Discovery Call</h3>
+            <p>Understand your goals, constraints, and expectations in 30 minutes.</p>
+          </div>
+          <div class="step">
+            <span>02</span>
+            <h3>Diagnostic Sprint</h3>
+            <p>Data, interviews, and quick wins to build a clear roadmap.</p>
+          </div>
+          <div class="step">
+            <span>03</span>
+            <h3>Execution Support</h3>
+            <p>Weekly check-ins, stakeholder updates, and implementation guidance.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="appointments" class="section appointments">
+        <div class="section-header">
+          <h2>Book an Appointment</h2>
+          <p>
+            Use this form to request a session. For now, requests will open your email client and
+            send the details directly to me.
+          </p>
+        </div>
+        <div class="form-grid">
+          <form class="appointment-form" data-appointment-form>
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" required placeholder="Jordan Smith" />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required placeholder="jordan@company.com" />
+            </div>
+            <div class="field">
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" placeholder="Company name" />
+            </div>
+            <div class="field">
+              <label for="service">Service interest</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a focus area</option>
+                <option>Growth Strategy Sprint</option>
+                <option>Operational Excellence</option>
+                <option>Leadership Advisory</option>
+                <option>Custom Engagement</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="date">Preferred date</label>
+              <input id="date" name="date" type="date" required />
+            </div>
+            <div class="field">
+              <label for="time">Preferred time</label>
+              <input id="time" name="time" type="time" required />
+            </div>
+            <div class="field span">
+              <label for="details">Project details</label>
+              <textarea
+                id="details"
+                name="details"
+                rows="5"
+                placeholder="Share your goals, timeline, and challenges."
+                required
+              ></textarea>
+            </div>
+            <button class="button" type="submit">Send Appointment Request</button>
+            <p class="form-note">
+              By clicking send, your email client will open with the appointment details pre-filled.
+            </p>
+          </form>
+          <aside class="appointment-card">
+            <h3>What happens next?</h3>
+            <ol>
+              <li>I reply within 24 hours to confirm timing.</li>
+              <li>You receive a calendar invite with a video link.</li>
+              <li>We align on scope and outcomes.</li>
+            </ol>
+            <div class="contact-box">
+              <p class="contact-title">Direct email</p>
+              <p class="contact-email" data-contact-email>hello@consultantstudio.com</p>
+              <button class="button outline" type="button" data-copy-email>
+                Copy email address
+              </button>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <h3>Consultant Studio</h3>
+        <p>Strategy, operations, and leadership advisory for ambitious teams.</p>
+      </div>
+      <div>
+        <p class="footer-label">Location</p>
+        <p>Remote worldwide · Based in Accra</p>
+      </div>
+      <div>
+        <p class="footer-label">Availability</p>
+        <p>New projects open in 2 weeks</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
